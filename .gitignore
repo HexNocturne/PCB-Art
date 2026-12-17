@@ -1,0 +1,14 @@
+.DS_Store
+._*
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+work/
+build/
+outputs/
+*.eprj3
+*.epcb2
+*.epro2
+*.zip

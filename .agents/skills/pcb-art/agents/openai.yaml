@@ -1,0 +1,4 @@
+interface:
+  display_name: "PCB Art"
+  short_description: "从双面画稿制作嘉立创彩色丝印、露铜沉金艺术板并回读核对"
+  default_prompt: "使用 $pcb-art 按确认稿分离彩印和沉金，核对背面方向与 Gerber。"

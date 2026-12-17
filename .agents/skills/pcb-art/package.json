@@ -1,0 +1,11 @@
+{
+  "name": "pcb-art",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "sharp": "0.35.6"
+  }
+}

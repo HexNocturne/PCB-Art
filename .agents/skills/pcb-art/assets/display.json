@@ -1,0 +1,243 @@
+[
+  [
+    {
+      "type": "CANVAS",
+      "ticket": 3,
+      "id": "CANVAS"
+    },
+    {
+      "originX": 0,
+      "originY": 0,
+      "unit": "mm",
+      "gridXSize": 5,
+      "gridYSize": 5,
+      "snapXSize": 5,
+      "snapYSize": 5,
+      "altSnapXSize": 1,
+      "altSnapYSize": 1,
+      "gridType": "OUTLETS",
+      "multiGridType": "NONE",
+      "multiGridRatio": 5,
+      "highlightValue": 0.5,
+      "layerBrightness": "NORMAL"
+    }
+  ],
+  [
+    {
+      "type": "SILK_OPTS",
+      "ticket": 4,
+      "id": "[\"SILK_OPTS\",3]"
+    },
+    {
+      "defaultColor": "#000000",
+      "baseColor": "#FFFFFF"
+    }
+  ],
+  [
+    {
+      "type": "SILK_OPTS",
+      "ticket": 5,
+      "id": "[\"SILK_OPTS\",4]"
+    },
+    {
+      "defaultColor": "#000000",
+      "baseColor": "#FFFFFF"
+    }
+  ],
+  [
+    {
+      "type": "PRIMITIVE",
+      "ticket": 6,
+      "id": "[\"PRIMITIVE\",\"ALL\",0]"
+    },
+    {
+      "display": true,
+      "color": null
+    }
+  ],
+  [
+    {
+      "type": "PRIMITIVE",
+      "ticket": 7,
+      "id": "[\"PRIMITIVE\",\"DRC\",0]"
+    },
+    {
+      "display": true,
+      "color": "#FFCC00"
+    }
+  ],
+  [
+    {
+      "type": "PRIMITIVE",
+      "ticket": 8,
+      "id": "[\"PRIMITIVE\",\"PROHIBITEDREGION\",0]"
+    },
+    {
+      "display": true,
+      "color": "#9966FF"
+    }
+  ],
+  [
+    {
+      "type": "PRIMITIVE",
+      "ticket": 9,
+      "id": "[\"PRIMITIVE\",\"BOARDSHAPE\",0]"
+    },
+    {
+      "display": true,
+      "color": "#6D6A69"
+    }
+  ],
+  [
+    {
+      "type": "PRIMITIVE",
+      "ticket": 10,
+      "id": "[\"PRIMITIVE\",\"PARTITION\",0]"
+    },
+    {
+      "display": true,
+      "color": "#C0C0C0"
+    }
+  ],
+  [
+    {
+      "type": "PRIMITIVE",
+      "ticket": 11,
+      "id": "[\"PRIMITIVE\",\"ALL\",48]"
+    },
+    {
+      "display": false,
+      "color": null
+    }
+  ],
+  [
+    {
+      "type": "PRIMITIVE",
+      "ticket": 12,
+      "id": "[\"PRIMITIVE\",\"ALL\",49]"
+    },
+    {
+      "display": false,
+      "color": null
+    }
+  ],
+  [
+    {
+      "type": "PRIMITIVE",
+      "ticket": 13,
+      "id": "[\"PRIMITIVE\",\"ALL\",50]"
+    },
+    {
+      "display": false,
+      "color": null
+    }
+  ],
+  [
+    {
+      "type": "PRIMITIVE",
+      "ticket": 14,
+      "id": "[\"PRIMITIVE\",\"ALL\",51]"
+    },
+    {
+      "display": false,
+      "color": null
+    }
+  ],
+  [
+    {
+      "type": "PRIMITIVE",
+      "ticket": 15,
+      "id": "[\"PRIMITIVE\",\"CURSOR\"]"
+    },
+    {
+      "display": true,
+      "color": "#00ffff"
+    }
+  ],
+  [
+    {
+      "type": "PRIMITIVE",
+      "ticket": 16,
+      "id": "[\"PRIMITIVE\",\"BACKGROUND\"]"
+    },
+    {
+      "display": true,
+      "color": "#000000"
+    }
+  ],
+  [
+    {
+      "type": "PRIMITIVE",
+      "ticket": 17,
+      "id": "[\"PRIMITIVE\",\"GRID\"]"
+    },
+    {
+      "display": true,
+      "color": "#ffffff"
+    }
+  ],
+  [
+    {
+      "type": "PRIMITIVE",
+      "ticket": 18,
+      "id": "[\"PRIMITIVE\",\"BOLDGRID\"]"
+    },
+    {
+      "display": true,
+      "color": "#ffffff"
+    }
+  ],
+  [
+    {
+      "type": "PRIMITIVE",
+      "ticket": 19,
+      "id": "[\"PRIMITIVE\",\"COORDINATEAXIS\"]"
+    },
+    {
+      "display": true,
+      "color": "#ffffff"
+    }
+  ],
+  [
+    {
+      "type": "PRIMITIVE",
+      "ticket": 20,
+      "id": "[\"PRIMITIVE\",\"SELECTBOX\"]"
+    },
+    {
+      "display": true,
+      "color": "#00ffff"
+    }
+  ],
+  [
+    {
+      "type": "NET",
+      "ticket": 22,
+      "id": "[\"NET\",\"\"]"
+    },
+    {
+      "netType": null,
+      "specialColor": null,
+      "retLine": true,
+      "differentialName": null,
+      "isPositiveNet": false,
+      "equalLengthGroupName": null
+    }
+  ],
+  [
+    {
+      "type": "D3_ATTRIBUTE",
+      "ticket": 1155,
+      "id": "D3_ATTRIBUTE"
+    },
+    {
+      "materials": "substrate_yellow",
+      "silkTechnology": "colorSilk",
+      "backgroundColor": "#202637",
+      "boardColor": "white",
+      "sprayColor": "gold",
+      "layerExpose": 0,
+      "substrateHeight": 0
+    }
+  ]
+]
